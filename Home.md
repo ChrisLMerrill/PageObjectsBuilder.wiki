@@ -2,7 +2,7 @@
 
 Allows the user to quickly create and edit a file that describes a group of page objects (a PageObjects file, POF) by interacting with the pages and elements in the browser.
 
-That file may then be used by test automation as a source for PageObjects information or translated into a suitable form.
+That file may then be used by test automation as a source for PageObjects information or translated into a suitable form for that purpose.
 
 # Main Features
 
@@ -13,6 +13,16 @@ That file may then be used by test automation as a source for PageObjects inform
 5. Load existing file (or use most recent from browser storage?)
 6. Save (download) edited file
 
+# PageObject attributes
 
+* **id** - a unique identifier for the page that can be used in code
+* **name** - human-friendly identifier for the page
+* **matchers** - a list of matching patterns used to identify the page, which allows the extension to determine which page the browser is currently on
+* **elements** - a list of elements on the pages (see element attributes)
 
+## Element attributes
+
+* **id** - an identifier for the element that can be used in code (unique within the page)
+* **name** - human-friendly identifier for the element
+* **locators** - a list of locators for finding the element on the page (in descending order of precedence)
 

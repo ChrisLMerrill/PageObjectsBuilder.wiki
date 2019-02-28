@@ -1,6 +1,6 @@
 # Goals
 
-Allows the user to quickly create and edit a data model that describes a group of page in an application by interacting with the pages and elements in the browser.
+Allows the user to quickly create and edit a data model that describes a group of pages in an application by interacting with the pages and elements in the browser.
 
 The result is a PageObjects file may then be used by test automation software as a dictionary of PageObjects information or translated into a suitable form for that purpose.
 

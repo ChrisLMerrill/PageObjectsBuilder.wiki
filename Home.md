@@ -23,6 +23,7 @@ The result is a PageObjects file may then be used by test automation software as
 ## Element attributes
 
 * **id** - an identifier for the element that can be used in code (unique within the page)
+* **type** - tag type such as span, table, button, etc
 * **name** - human-friendly identifier for the element
 * **locators** - a list of locators for finding the element on the page (in descending order of precedence)
 

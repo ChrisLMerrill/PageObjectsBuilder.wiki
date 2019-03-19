@@ -15,6 +15,8 @@ The result is a PageObjects file may then be used by test automation software as
 
 # PageObject attributes
 
+* **library version** - The version of the library that created this file.
+* **version** - The version of the Page Object
 * **id** - a unique identifier for the page that can be used in code
 * **name** - human-friendly identifier for the page
 * **matchers** - a list of matching patterns used to identify the page, which allows the extension to determine which page the browser is currently on

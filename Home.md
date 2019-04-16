@@ -13,6 +13,10 @@ The result is a PageObjects file may then be used by test automation software as
 5. Load existing file (or use most recent from browser storage?)
 6. Save (download) edited file
 
+# File format
+
+See [File-format](https://github.com/ChrisLMerrill/PageObjectsBuilder/wiki/File-format) page.
+
 # PageObject attributes
 
 * **library version** - The version of the library that created this file.

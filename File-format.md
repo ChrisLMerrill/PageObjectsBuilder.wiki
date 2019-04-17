@@ -13,6 +13,8 @@ The page-object data is stored in JSON. The following is a description of the st
     * uid (machine-friendly unique identifier)
     * tag (optional, HTML tag type, e.g. h1, a, img)
     * locators (list of locators that can be used to find this element on the page
+      * type (the location method)
+      * data (used by the locator of specific types)
 
 # Example
 

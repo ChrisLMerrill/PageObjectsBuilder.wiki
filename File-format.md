@@ -18,16 +18,19 @@ The page-object data is stored in JSON. The following is a description of the st
 
 ```
 {
-"version":1,
-"pages":
-  [
-  {
-    "name":"Page number 1",
-    "uid":123123123,
-    "url":"https://github.com/ChrisLMerrill/PageObjectsBuilder/wiki/File-format",
-    "matchers":
-  },
-  { ... page 2 ... }
-  ]
+    "version": 1,
+    "pages": [
+        {
+            "name": "Page number 1",
+            "uid": 123123123,
+            "url": "https://github.com/ChrisLMerrill/PageObjectsBuilder/wiki/File-format",
+            "matchers": [
+                {"type":"title_match","value":"File format * ChrisLMerrill/PageObjectsBuilder Wiki"}
+            ],
+            "elements": [
+                {}
+            ]
+        }
+    ]
 }
 ```

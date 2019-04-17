@@ -13,3 +13,21 @@ The page-object data is stored in JSON. The following is a description of the st
     * uid (machine-friendly unique identifier)
     * tag (optional, HTML tag type, e.g. h1, a, img)
     * locators (list of locators that can be used to find this element on the page
+
+# Example
+
+```
+{
+"version":1,
+"pages":
+  [
+  {
+    "name":"Page number 1",
+    "uid":123123123,
+    "url":"https://github.com/ChrisLMerrill/PageObjectsBuilder/wiki/File-format",
+    "matchers":
+  },
+  { ... page 2 ... }
+  ]
+}
+```

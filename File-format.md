@@ -28,7 +28,15 @@ The page-object data is stored in JSON. The following is a description of the st
                 {"type":"title_match","value":"File format * ChrisLMerrill/PageObjectsBuilder Wiki"}
             ],
             "elements": [
-                {}
+                {
+                    "name":"Edit button",
+                    "uid": 456456465,
+                    "tag":"input",
+                    "locators": [
+                        {"type":"css", "data":".edit.button"},
+                        {"type":"xpath", "data":"(//input)[3]"}
+                    ]
+                }
             ]
         }
     ]
